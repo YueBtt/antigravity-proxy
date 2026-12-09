@@ -1,0 +1,46 @@
+# Sensitive credentials & tokens (NEVER commit real credentials)
+credentials.json
+accounts.json
+ez_accounts.json
+ez_account.json
+ez_token_*.txt
+ezcomplete_token.txt
+ezcomplete_balance.txt
+meta_token.txt
+meta_refresh.txt
+codebuddy_credentials.json
+todayai_credentials.json
+daily_stats.json
+request_logs.json
+*.pid
+*.bak*
+*.before_*
+*.cold_*
+*.cool_*
+*.loc*
+*.panel*
+*.prefix*
+*.new
+healthy_bak
+.argon_alerted
+*.env
+operating_policy*.txt
+image_policy.txt
+ez_image_jailbreak.txt
+model_policy_map.json
+model_policy_map.json.healthy_bak
+model_policy/*.md
+!model_policy/*.template
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+*.err
+
+# OS files
+.DS_Store
+Thumbs.db
